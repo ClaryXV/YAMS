@@ -106,14 +106,14 @@ def verifier_combinaison(combinaison_a_verifier):
         valeur = list(valeurs.values())
         brelan = False
         for i in range(1, 7):
-            if valeur.count(i) == 3:  #compte si un chiffre est apparu 3x
+            if valeur.count(i) >= 3:  #compte si un chiffre est apparu au moins 3x
                 brelan = True
         return brelan
     elif str(combinaison_a_verifier) == "carré":
         valeur = list(valeurs.values())
         carré = False
         for i in range(1, 7):
-            if valeur.count(i) == 4: #compte si un chiffre est apparu 4x
+            if valeur.count(i) >= 4: #compte si un chiffre est apparu au moins 4x
                 carré = True
         return carré
     elif str(combinaison_a_verifier) == "full":
@@ -235,8 +235,6 @@ def tour(nom_joueur):
           
     if combinaison not in joueurs[nom_joueur]["combinaisons_utilisees"]:
         points_combi = points(combinaison)
-        #if points_combi == 0:
-            #joueurs[nom_joueur][combinaison] = points_combi 
         joueurs[nom_joueur][combinaison] = points_combi
         print("Points pour "+ str(combinaison) + " : " + str(points_combi))
         joueurs[nom_joueur]["combinaisons_utilisees"].append(combinaison)
@@ -277,10 +275,13 @@ def fonction_principale():
     print("Bienvenue au jeu de Yams !")
     regles_du_jeu()
 
-    nb_joueurs = int(input("Combien de joueurs êtes-vous ? "))
-    if nb_joueurs < 2 or nb_joueurs > 6:
-        print("Vous êtes soit trop ou pas assez pour jouer au yams.")
-        return
+    nb_joueurs = 0
+    while nb_joueurs < 2 or nb_joueurs > 6:
+        saisie = input("Combien de joueurs êtes-vous ? (entre 2 et 6) ")
+        if saisie.strip().isdigit():
+            nb_joueurs = int(saisie)
+        if nb_joueurs < 2 or nb_joueurs > 6:
+            print("Vous êtes soit trop ou pas assez pour jouer au yams.")
 
     for i in range(1, nb_joueurs + 1):
         nom_joueur = "Joueur" + str(i)
@@ -323,9 +324,3 @@ def fonction_principale():
 
 
 fonction_principale()
-
-
-
-# split =  permet de couper une chaine de caractere en morceaux, chaque morceau étant séparé des autres par une espace.
-# strip = supprime les caractères d'espacement en début de chaîne et en fin de chaîne
-# upper = mettre en majuscule une chaine de caractere
