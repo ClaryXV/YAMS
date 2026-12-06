@@ -70,4 +70,4 @@ python yams.py
 
 ## Auteurs
 
-Projet réalisé par [ClaryXV](https://github.com/ClaryXV) et son binôme.
+Projet réalisé par [ClaryXV](https://github.com/ClaryXV).
