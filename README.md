@@ -1,11 +1,7 @@
 # 🎲 Yams
 
-![Python 3](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
-![Joueurs](https://img.shields.io/badge/joueurs-2%20à%206-success)
-![Dépendances](https://img.shields.io/badge/dépendances-aucune-lightgrey)
-
 Un jeu de **Yams** en console, en Python, pour **2 à 6 joueurs** sur le même ordinateur.
-Un seul fichier, aucune dépendance, et une interface plein écran dans le terminal : l'écran est effacé à chaque étape, sans historique visible, comme dans `vim` ou `nano`.
+Un seul fichier, aucune dépendance, et une interface plein écran dans le terminal.
 
 <p align="center">
   <img src="screenshots/04-combinaison.png" alt="Un tour de jeu" width="720">
