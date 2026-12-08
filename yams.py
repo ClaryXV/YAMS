@@ -123,7 +123,6 @@ def attendre():
     saisir("\nAppuyez sur Entrée pour continuer...")
 
 
-#nous 2
 def regles_du_jeu():
     """Entrée: aucune
        Sortie : chaîne de caractères
@@ -141,7 +140,6 @@ def regles_du_jeu():
     )
 
 
-#lison
 def lancer_dé(dés):
     """
     Entrée: une liste de chaîne de caractères
@@ -157,7 +155,6 @@ def lancer_dé(dés):
     return valeurs
 
 
-#lison
 def afficher(dés):
     """
     Entrée : une liste de chaîne de caractères
@@ -169,7 +166,6 @@ def afficher(dés):
         print("Dé " + str(dé) + " : " + str(valeurs[dé]))
 
 
-#lenny
 def verifier_combinaison(combinaison_a_verifier):
     """
     Entrée : une chaine de caractère, le nom de la combinaison
@@ -249,8 +245,6 @@ def verifier_combinaison(combinaison_a_verifier):
                 yams = True
         return yams
 
-
-#lenny
 def points(combinaison_a_verifier):
     """
     Entrée : une chaine de caractère, le nom de la combinaison
@@ -315,7 +309,6 @@ def afficher_ecran_tour(nom_joueur, num_tour):
     print("(tapez 'quit' à tout moment pour quitter)\n")
 
 
-#lison
 def tour(nom_joueur, num_tour):
     """
     Entrée : nom_joueur (le joueur choisi) et num_tour (le numéro du tour en cours)
@@ -376,7 +369,6 @@ def tour(nom_joueur, num_tour):
     attendre()
 
 
-#lenny
 def afficher_feuille_de_score(num_tour):
     """
     Entrée : le numéro du tour qui vient de se terminer (entier)
@@ -438,7 +430,6 @@ def choisir_noms(nb_joueurs):
     return noms
 
 
-#lenny
 def fonction_principale():
     """
     Entrée : aucune
